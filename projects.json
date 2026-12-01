@@ -8,5 +8,15 @@
       "hy": "Հայաստանի բոլոր հրապարակային նորակառույցները մեկ քարտեզի վրա՝ 1 մ²-ի գներ, շինարարության փուլ, կառուցապատողների վարկանիշ դատական գործերով, սեփականության կապեր և շուկայի փոփոխությունը ժամանակի ընթացքում։"
     },
     "tags": { "en": ["Map", "Analytics", "SQLite"], "hy": ["Քարտեզ", "Վերլուծություն", "SQLite"] }
+  },
+  {
+    "url": "armenia-suppliers/suppliers.html",
+    "repo": "https://github.com/colombo-am/armenia-suppliers",
+    "title": { "en": "Armenian suppliers", "hy": "Հայկական մատակարարներ" },
+    "description": {
+      "en": "Armenian producers and importers of everyday supermarket goods, by aisle, with phones and online shops checked on their own websites, plus one search over the prices they publish.",
+      "hy": "Սուպերմարկետային ամենօրյա ապրանքների հայկական արտադրողներն ու ներմուծողները՝ ըստ բաժինների, իրենց կայքերում ստուգված հեռախոսներով և առցանց խանութներով, ինչպես նաև նրանց հրապարակած գների որոնում։"
+    },
+    "tags": { "en": ["Directory", "Prices", "Bilingual"], "hy": ["Տեղեկատու", "Գներ", "Երկլեզու"] }
   }
 ]
