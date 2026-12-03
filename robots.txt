@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://colombo-am.github.io/armenia-new-builds/sitemap.xml
+Sitemap: https://colombo-am.github.io/armenia-suppliers/sitemap.xml
